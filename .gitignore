@@ -1,0 +1,13 @@
+.idea/
+*.iml
+target/
+out/
+build/
+runtime/plugins/*.jar
+runtime/index/
+datasets/
+logs/
+.env
+*.log
+.DS_Store
+Thumbs.db
