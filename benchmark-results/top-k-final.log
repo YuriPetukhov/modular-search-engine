@@ -1,0 +1,496 @@
+# JMH version: 1.37
+# VM version: JDK 21.0.10, OpenJDK 64-Bit Server VM, 21.0.10+7-Debian-1deb13u1
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 2 iterations, 200 ms each
+# Measurement: 3 iterations, 200 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK
+# Parameters: (algorithmId = full-sort, candidateCount = 50000, limit = 10)
+
+# Run progress: 0.00% complete, ETA 00:00:08
+# Fork: 1 of 1
+# Warmup Iteration   1: 9810.743 us/op
+# Warmup Iteration   2: 9253.650 us/op
+Iteration   1: 9030.441 us/op
+                 gc.alloc.rate:      45.461 MB/sec
+                 gc.alloc.rate.norm: 431163.478 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 9006.723 us/op
+                 gc.alloc.rate:      45.583 MB/sec
+                 gc.alloc.rate.norm: 431162.087 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 9248.558 us/op
+                 gc.alloc.rate:      44.379 MB/sec
+                 gc.alloc.rate.norm: 431177.091 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK":
+  9095.241 ±(99.9%) 2431.979 us/op [Average]
+  (min, avg, max) = (9006.723, 9095.241, 9248.558), stdev = 133.305
+  CI (99.9%): [6663.262, 11527.219] (assumes normal distribution)
+
+Secondary result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK:gc.alloc.rate":
+  45.141 ±(99.9%) 12.094 MB/sec [Average]
+  (min, avg, max) = (44.379, 45.141, 45.583), stdev = 0.663
+  CI (99.9%): [33.047, 57.235] (assumes normal distribution)
+
+Secondary result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK:gc.alloc.rate.norm":
+  431167.552 ±(99.9%) 151.243 B/op [Average]
+  (min, avg, max) = (431162.087, 431167.552, 431177.091), stdev = 8.290
+  CI (99.9%): [431016.309, 431318.795] (assumes normal distribution)
+
+Secondary result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.10, OpenJDK 64-Bit Server VM, 21.0.10+7-Debian-1deb13u1
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 2 iterations, 200 ms each
+# Measurement: 3 iterations, 200 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK
+# Parameters: (algorithmId = full-sort, candidateCount = 50000, limit = 100)
+
+# Run progress: 12.50% complete, ETA 00:00:11
+# Fork: 1 of 1
+# Warmup Iteration   1: 9647.009 us/op
+# Warmup Iteration   2: 9100.575 us/op
+Iteration   1: 9225.914 us/op
+                 gc.alloc.rate:      44.541 MB/sec
+                 gc.alloc.rate.norm: 431537.091 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 9054.569 us/op
+                 gc.alloc.rate:      45.376 MB/sec
+                 gc.alloc.rate.norm: 431523.478 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 9126.753 us/op
+                 gc.alloc.rate:      45.000 MB/sec
+                 gc.alloc.rate.norm: 431537.091 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK":
+  9135.745 ±(99.9%) 1569.433 us/op [Average]
+  (min, avg, max) = (9054.569, 9135.745, 9225.914), stdev = 86.026
+  CI (99.9%): [7566.312, 10705.179] (assumes normal distribution)
+
+Secondary result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK:gc.alloc.rate":
+  44.972 ±(99.9%) 7.624 MB/sec [Average]
+  (min, avg, max) = (44.541, 44.972, 45.376), stdev = 0.418
+  CI (99.9%): [37.349, 52.596] (assumes normal distribution)
+
+Secondary result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK:gc.alloc.rate.norm":
+  431532.553 ±(99.9%) 143.382 B/op [Average]
+  (min, avg, max) = (431523.478, 431532.553, 431537.091), stdev = 7.859
+  CI (99.9%): [431389.171, 431675.936] (assumes normal distribution)
+
+Secondary result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.10, OpenJDK 64-Bit Server VM, 21.0.10+7-Debian-1deb13u1
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 2 iterations, 200 ms each
+# Measurement: 3 iterations, 200 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK
+# Parameters: (algorithmId = full-sort, candidateCount = 100000, limit = 10)
+
+# Run progress: 25.00% complete, ETA 00:00:10
+# Fork: 1 of 1
+# Warmup Iteration   1: 21972.677 us/op
+# Warmup Iteration   2: 21098.183 us/op
+Iteration   1: 20539.373 us/op
+                 gc.alloc.rate:      39.987 MB/sec
+                 gc.alloc.rate.norm: 862640.800 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 20718.526 us/op
+                 gc.alloc.rate:      39.642 MB/sec
+                 gc.alloc.rate.norm: 862637.600 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 20248.937 us/op
+                 gc.alloc.rate:      40.553 MB/sec
+                 gc.alloc.rate.norm: 862640.800 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK":
+  20502.279 ±(99.9%) 4323.427 us/op [Average]
+  (min, avg, max) = (20248.937, 20502.279, 20718.526), stdev = 236.982
+  CI (99.9%): [16178.851, 24825.706] (assumes normal distribution)
+
+Secondary result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK:gc.alloc.rate":
+  40.061 ±(99.9%) 8.394 MB/sec [Average]
+  (min, avg, max) = (39.642, 40.061, 40.553), stdev = 0.460
+  CI (99.9%): [31.667, 48.455] (assumes normal distribution)
+
+Secondary result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK:gc.alloc.rate.norm":
+  862639.733 ±(99.9%) 33.706 B/op [Average]
+  (min, avg, max) = (862637.600, 862639.733, 862640.800), stdev = 1.848
+  CI (99.9%): [862606.028, 862673.439] (assumes normal distribution)
+
+Secondary result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.10, OpenJDK 64-Bit Server VM, 21.0.10+7-Debian-1deb13u1
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 2 iterations, 200 ms each
+# Measurement: 3 iterations, 200 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK
+# Parameters: (algorithmId = full-sort, candidateCount = 100000, limit = 100)
+
+# Run progress: 37.50% complete, ETA 00:00:08
+# Fork: 1 of 1
+# Warmup Iteration   1: 22522.554 us/op
+# Warmup Iteration   2: 20992.489 us/op
+Iteration   1: 20543.918 us/op
+                 gc.alloc.rate:      39.983 MB/sec
+                 gc.alloc.rate.norm: 863000.800 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 20441.323 us/op
+                 gc.alloc.rate:      40.185 MB/sec
+                 gc.alloc.rate.norm: 862997.600 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 20916.954 us/op
+                 gc.alloc.rate:      39.266 MB/sec
+                 gc.alloc.rate.norm: 863000.800 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK":
+  20634.065 ±(99.9%) 4566.443 us/op [Average]
+  (min, avg, max) = (20441.323, 20634.065, 20916.954), stdev = 250.302
+  CI (99.9%): [16067.622, 25200.507] (assumes normal distribution)
+
+Secondary result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK:gc.alloc.rate":
+  39.811 ±(99.9%) 8.810 MB/sec [Average]
+  (min, avg, max) = (39.266, 39.811, 40.185), stdev = 0.483
+  CI (99.9%): [31.001, 48.621] (assumes normal distribution)
+
+Secondary result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK:gc.alloc.rate.norm":
+  862999.733 ±(99.9%) 33.706 B/op [Average]
+  (min, avg, max) = (862997.600, 862999.733, 863000.800), stdev = 1.848
+  CI (99.9%): [862966.028, 863033.439] (assumes normal distribution)
+
+Secondary result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.10, OpenJDK 64-Bit Server VM, 21.0.10+7-Debian-1deb13u1
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 2 iterations, 200 ms each
+# Measurement: 3 iterations, 200 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK
+# Parameters: (algorithmId = bounded-heap, candidateCount = 50000, limit = 10)
+
+# Run progress: 50.00% complete, ETA 00:00:06
+# Fork: 1 of 1
+# Warmup Iteration   1: 151.853 us/op
+# Warmup Iteration   2: 134.803 us/op
+Iteration   1: 126.600 us/op
+                 gc.alloc.rate:      3.222 MB/sec
+                 gc.alloc.rate.norm: 428.323 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 125.723 us/op
+                 gc.alloc.rate:      3.245 MB/sec
+                 gc.alloc.rate.norm: 428.380 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 127.057 us/op
+                 gc.alloc.rate:      3.208 MB/sec
+                 gc.alloc.rate.norm: 428.388 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK":
+  126.460 ±(99.9%) 12.366 us/op [Average]
+  (min, avg, max) = (125.723, 126.460, 127.057), stdev = 0.678
+  CI (99.9%): [114.094, 138.826] (assumes normal distribution)
+
+Secondary result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK:gc.alloc.rate":
+  3.225 ±(99.9%) 0.342 MB/sec [Average]
+  (min, avg, max) = (3.208, 3.225, 3.245), stdev = 0.019
+  CI (99.9%): [2.883, 3.566] (assumes normal distribution)
+
+Secondary result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK:gc.alloc.rate.norm":
+  428.364 ±(99.9%) 0.648 B/op [Average]
+  (min, avg, max) = (428.323, 428.364, 428.388), stdev = 0.036
+  CI (99.9%): [427.716, 429.012] (assumes normal distribution)
+
+Secondary result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.10, OpenJDK 64-Bit Server VM, 21.0.10+7-Debian-1deb13u1
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 2 iterations, 200 ms each
+# Measurement: 3 iterations, 200 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK
+# Parameters: (algorithmId = bounded-heap, candidateCount = 50000, limit = 100)
+
+# Run progress: 62.50% complete, ETA 00:00:05
+# Fork: 1 of 1
+# Warmup Iteration   1: 251.515 us/op
+# Warmup Iteration   2: 169.849 us/op
+Iteration   1: 165.146 us/op
+                 gc.alloc.rate:      10.682 MB/sec
+                 gc.alloc.rate.norm: 1853.634 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 170.128 us/op
+                 gc.alloc.rate:      10.366 MB/sec
+                 gc.alloc.rate.norm: 1853.791 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 170.648 us/op
+                 gc.alloc.rate:      10.341 MB/sec
+                 gc.alloc.rate.norm: 1853.985 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK":
+  168.641 ±(99.9%) 55.415 us/op [Average]
+  (min, avg, max) = (165.146, 168.641, 170.648), stdev = 3.037
+  CI (99.9%): [113.226, 224.056] (assumes normal distribution)
+
+Secondary result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK:gc.alloc.rate":
+  10.463 ±(99.9%) 3.475 MB/sec [Average]
+  (min, avg, max) = (10.341, 10.463, 10.682), stdev = 0.190
+  CI (99.9%): [6.988, 13.938] (assumes normal distribution)
+
+Secondary result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK:gc.alloc.rate.norm":
+  1853.803 ±(99.9%) 3.209 B/op [Average]
+  (min, avg, max) = (1853.634, 1853.803, 1853.985), stdev = 0.176
+  CI (99.9%): [1850.594, 1857.012] (assumes normal distribution)
+
+Secondary result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.10, OpenJDK 64-Bit Server VM, 21.0.10+7-Debian-1deb13u1
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 2 iterations, 200 ms each
+# Measurement: 3 iterations, 200 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK
+# Parameters: (algorithmId = bounded-heap, candidateCount = 100000, limit = 10)
+
+# Run progress: 75.00% complete, ETA 00:00:03
+# Fork: 1 of 1
+# Warmup Iteration   1: 274.791 us/op
+# Warmup Iteration   2: 254.818 us/op
+Iteration   1: 250.341 us/op
+                 gc.alloc.rate:      1.646 MB/sec
+                 gc.alloc.rate.norm: 432.538 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 256.341 us/op
+                 gc.alloc.rate:      1.606 MB/sec
+                 gc.alloc.rate.norm: 432.745 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 252.040 us/op
+                 gc.alloc.rate:      1.634 MB/sec
+                 gc.alloc.rate.norm: 432.672 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK":
+  252.907 ±(99.9%) 56.425 us/op [Average]
+  (min, avg, max) = (250.341, 252.907, 256.341), stdev = 3.093
+  CI (99.9%): [196.482, 309.332] (assumes normal distribution)
+
+Secondary result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK:gc.alloc.rate":
+  1.629 ±(99.9%) 0.368 MB/sec [Average]
+  (min, avg, max) = (1.606, 1.629, 1.646), stdev = 0.020
+  CI (99.9%): [1.260, 1.997] (assumes normal distribution)
+
+Secondary result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK:gc.alloc.rate.norm":
+  432.652 ±(99.9%) 1.914 B/op [Average]
+  (min, avg, max) = (432.538, 432.652, 432.745), stdev = 0.105
+  CI (99.9%): [430.737, 434.566] (assumes normal distribution)
+
+Secondary result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.10, OpenJDK 64-Bit Server VM, 21.0.10+7-Debian-1deb13u1
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 2 iterations, 200 ms each
+# Measurement: 3 iterations, 200 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK
+# Parameters: (algorithmId = bounded-heap, candidateCount = 100000, limit = 100)
+
+# Run progress: 87.50% complete, ETA 00:00:01
+# Fork: 1 of 1
+# Warmup Iteration   1: 458.767 us/op
+# Warmup Iteration   2: 308.614 us/op
+Iteration   1: 303.600 us/op
+                 gc.alloc.rate:      5.828 MB/sec
+                 gc.alloc.rate.norm: 1858.421 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 312.331 us/op
+                 gc.alloc.rate:      5.665 MB/sec
+                 gc.alloc.rate.norm: 1858.663 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 308.462 us/op
+                 gc.alloc.rate:      5.734 MB/sec
+                 gc.alloc.rate.norm: 1858.597 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK":
+  308.131 ±(99.9%) 79.815 us/op [Average]
+  (min, avg, max) = (303.600, 308.131, 312.331), stdev = 4.375
+  CI (99.9%): [228.316, 387.946] (assumes normal distribution)
+
+Secondary result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK:gc.alloc.rate":
+  5.743 ±(99.9%) 1.490 MB/sec [Average]
+  (min, avg, max) = (5.665, 5.743, 5.828), stdev = 0.082
+  CI (99.9%): [4.252, 7.233] (assumes normal distribution)
+
+Secondary result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK:gc.alloc.rate.norm":
+  1858.560 ±(99.9%) 2.283 B/op [Average]
+  (min, avg, max) = (1858.421, 1858.560, 1858.663), stdev = 0.125
+  CI (99.9%): [1856.277, 1860.843] (assumes normal distribution)
+
+Secondary result "de.yuripetukhov.search.benchmark.TopKJmhBenchmark.selectTopK:gc.count":
+  ≈ 0 counts
+
+
+# Run complete. Total time: 00:00:13
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                                       (algorithmId)  (candidateCount)  (limit)  Mode  Cnt       Score      Error   Units
+TopKJmhBenchmark.selectTopK                         full-sort             50000       10  avgt    3    9095.241 ± 2431.979   us/op
+TopKJmhBenchmark.selectTopK:gc.alloc.rate           full-sort             50000       10  avgt    3      45.141 ±   12.094  MB/sec
+TopKJmhBenchmark.selectTopK:gc.alloc.rate.norm      full-sort             50000       10  avgt    3  431167.552 ±  151.243    B/op
+TopKJmhBenchmark.selectTopK:gc.count                full-sort             50000       10  avgt    3         ≈ 0             counts
+TopKJmhBenchmark.selectTopK                         full-sort             50000      100  avgt    3    9135.745 ± 1569.433   us/op
+TopKJmhBenchmark.selectTopK:gc.alloc.rate           full-sort             50000      100  avgt    3      44.972 ±    7.624  MB/sec
+TopKJmhBenchmark.selectTopK:gc.alloc.rate.norm      full-sort             50000      100  avgt    3  431532.553 ±  143.382    B/op
+TopKJmhBenchmark.selectTopK:gc.count                full-sort             50000      100  avgt    3         ≈ 0             counts
+TopKJmhBenchmark.selectTopK                         full-sort            100000       10  avgt    3   20502.279 ± 4323.427   us/op
+TopKJmhBenchmark.selectTopK:gc.alloc.rate           full-sort            100000       10  avgt    3      40.061 ±    8.394  MB/sec
+TopKJmhBenchmark.selectTopK:gc.alloc.rate.norm      full-sort            100000       10  avgt    3  862639.733 ±   33.706    B/op
+TopKJmhBenchmark.selectTopK:gc.count                full-sort            100000       10  avgt    3         ≈ 0             counts
+TopKJmhBenchmark.selectTopK                         full-sort            100000      100  avgt    3   20634.065 ± 4566.443   us/op
+TopKJmhBenchmark.selectTopK:gc.alloc.rate           full-sort            100000      100  avgt    3      39.811 ±    8.810  MB/sec
+TopKJmhBenchmark.selectTopK:gc.alloc.rate.norm      full-sort            100000      100  avgt    3  862999.733 ±   33.706    B/op
+TopKJmhBenchmark.selectTopK:gc.count                full-sort            100000      100  avgt    3         ≈ 0             counts
+TopKJmhBenchmark.selectTopK                      bounded-heap             50000       10  avgt    3     126.460 ±   12.366   us/op
+TopKJmhBenchmark.selectTopK:gc.alloc.rate        bounded-heap             50000       10  avgt    3       3.225 ±    0.342  MB/sec
+TopKJmhBenchmark.selectTopK:gc.alloc.rate.norm   bounded-heap             50000       10  avgt    3     428.364 ±    0.648    B/op
+TopKJmhBenchmark.selectTopK:gc.count             bounded-heap             50000       10  avgt    3         ≈ 0             counts
+TopKJmhBenchmark.selectTopK                      bounded-heap             50000      100  avgt    3     168.641 ±   55.415   us/op
+TopKJmhBenchmark.selectTopK:gc.alloc.rate        bounded-heap             50000      100  avgt    3      10.463 ±    3.475  MB/sec
+TopKJmhBenchmark.selectTopK:gc.alloc.rate.norm   bounded-heap             50000      100  avgt    3    1853.803 ±    3.209    B/op
+TopKJmhBenchmark.selectTopK:gc.count             bounded-heap             50000      100  avgt    3         ≈ 0             counts
+TopKJmhBenchmark.selectTopK                      bounded-heap            100000       10  avgt    3     252.907 ±   56.425   us/op
+TopKJmhBenchmark.selectTopK:gc.alloc.rate        bounded-heap            100000       10  avgt    3       1.629 ±    0.368  MB/sec
+TopKJmhBenchmark.selectTopK:gc.alloc.rate.norm   bounded-heap            100000       10  avgt    3     432.652 ±    1.914    B/op
+TopKJmhBenchmark.selectTopK:gc.count             bounded-heap            100000       10  avgt    3         ≈ 0             counts
+TopKJmhBenchmark.selectTopK                      bounded-heap            100000      100  avgt    3     308.131 ±   79.815   us/op
+TopKJmhBenchmark.selectTopK:gc.alloc.rate        bounded-heap            100000      100  avgt    3       5.743 ±    1.490  MB/sec
+TopKJmhBenchmark.selectTopK:gc.alloc.rate.norm   bounded-heap            100000      100  avgt    3    1858.560 ±    2.283    B/op
+TopKJmhBenchmark.selectTopK:gc.count             bounded-heap            100000      100  avgt    3         ≈ 0             counts
+
+Benchmark result is saved to benchmark-results/top-k-final.json
+	Command being timed: "java -Xms2g -Xmx2g -jar benchmarks-final.jar .*TopKJmhBenchmark.* -p candidateCount=50000,100000 -p limit=10,100 -wi 2 -i 3 -w 200ms -r 200ms -f 1 -t 1 -prof gc -rf json -rff benchmark-results/top-k-final.json"
+	User time (seconds): 20.37
+	System time (seconds): 2.07
+	Percent of CPU this job got: 158%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.14
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 402044
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 0
+	Voluntary context switches: 101
+	Involuntary context switches: 0
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

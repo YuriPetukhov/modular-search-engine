@@ -12,5 +12,28 @@
 
     <artifactId>plugins</artifactId>
     <packaging>pom</packaging>
-    <name>plugins</name>
+
+    <modules>
+        <module>basic-tokenizer-plugin</module>
+        <module>basic-text-analysis-plugin</module>
+        <module>sorted-inverted-index-plugin</module>
+        <module>hash-inverted-index-plugin</module>
+        <module>term-statistics-index-plugin</module>
+        <module>bm25-ranking-plugin</module>
+        <module>full-sort-top-k-plugin</module>
+        <module>bounded-priority-queue-top-k-plugin</module>
+        <module>binary-search-state-store-plugin</module>
+        <module>parallel-segment-indexing-plugin</module>
+        <module>exact-text-search-plugin</module>
+        <module>multi-pattern-search-plugin</module>
+        <module>context-search-plugin</module>
+        <module>similarity-search-plugin</module>
+        <module>corpus-statistics-plugin</module>
+        <module>vector-search-plugin</module>
+        <module>basic-search-service-plugin</module>
+        <module>tsv-document-source-plugin</module>
+        <module>sitemap-document-source-plugin</module>
+        <module>console-ui-plugin</module>
+        <module>web-ui-plugin</module>
+    </modules>
 </project>

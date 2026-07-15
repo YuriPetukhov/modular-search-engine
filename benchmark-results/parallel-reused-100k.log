@@ -1,0 +1,244 @@
+# JMH version: 1.37
+# VM version: JDK 21.0.10, OpenJDK 64-Bit Server VM, 21.0.10+7-Debian-1deb13u1
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 100 ms each
+# Measurement: 2 iterations, 100 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor
+# Parameters: (documentCount = 100000, parallelism = 1)
+
+# Run progress: 0.00% complete, ETA 00:00:01
+# Fork: 1 of 1
+# Warmup Iteration   1: 1226.908 ms/op
+Iteration   1: 1125.270 ms/op
+                 gc.alloc.rate:      610.205 MB/sec
+                 gc.alloc.rate.norm: 720408128.000 B/op
+                 gc.count:           4.000 counts
+                 gc.time:            252.000 ms
+
+Iteration   2: 1129.131 ms/op
+                 gc.alloc.rate:      608.099 MB/sec
+                 gc.alloc.rate.norm: 720409944.000 B/op
+                 gc.count:           3.000 counts
+                 gc.time:            298.000 ms
+
+
+
+Result "de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor":
+  1127.201 ms/op
+
+Secondary result "de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.alloc.rate":
+  609.152 MB/sec
+
+Secondary result "de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.alloc.rate.norm":
+  720409036.000 B/op
+
+Secondary result "de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.count":
+  3.500 counts
+
+Secondary result "de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.time":
+  275.000 ms
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.10, OpenJDK 64-Bit Server VM, 21.0.10+7-Debian-1deb13u1
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 100 ms each
+# Measurement: 2 iterations, 100 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor
+# Parameters: (documentCount = 100000, parallelism = 2)
+
+# Run progress: 25.00% complete, ETA 00:00:13
+# Fork: 1 of 1
+# Warmup Iteration   1: 1156.461 ms/op
+Iteration   1: 532.226 ms/op
+                 gc.alloc.rate:      1289.723 MB/sec
+                 gc.alloc.rate.norm: 720408680.000 B/op
+                 gc.count:           4.000 counts
+                 gc.time:            281.000 ms
+
+Iteration   2: 537.260 ms/op
+                 gc.alloc.rate:      1276.494 MB/sec
+                 gc.alloc.rate.norm: 720412120.000 B/op
+                 gc.count:           3.000 counts
+                 gc.time:            274.000 ms
+
+
+
+Result "de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor":
+  534.743 ms/op
+
+Secondary result "de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.alloc.rate":
+  1283.109 MB/sec
+
+Secondary result "de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.alloc.rate.norm":
+  720410400.000 B/op
+
+Secondary result "de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.count":
+  3.500 counts
+
+Secondary result "de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.time":
+  277.500 ms
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.10, OpenJDK 64-Bit Server VM, 21.0.10+7-Debian-1deb13u1
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 100 ms each
+# Measurement: 2 iterations, 100 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor
+# Parameters: (documentCount = 100000, parallelism = 4)
+
+# Run progress: 50.00% complete, ETA 00:00:07
+# Fork: 1 of 1
+# Warmup Iteration   1: 1414.170 ms/op
+Iteration   1: 609.427 ms/op
+                 gc.alloc.rate:      1126.579 MB/sec
+                 gc.alloc.rate.norm: 720409336.000 B/op
+                 gc.count:           5.000 counts
+                 gc.time:            429.000 ms
+
+Iteration   2: 514.779 ms/op
+                 gc.alloc.rate:      1331.790 MB/sec
+                 gc.alloc.rate.norm: 720413896.000 B/op
+                 gc.count:           3.000 counts
+                 gc.time:            325.000 ms
+
+
+
+Result "de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor":
+  562.103 ms/op
+
+Secondary result "de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.alloc.rate":
+  1229.184 MB/sec
+
+Secondary result "de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.alloc.rate.norm":
+  720411616.000 B/op
+
+Secondary result "de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.count":
+  4.000 counts
+
+Secondary result "de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.time":
+  377.000 ms
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.10, OpenJDK 64-Bit Server VM, 21.0.10+7-Debian-1deb13u1
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 100 ms each
+# Measurement: 2 iterations, 100 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor
+# Parameters: (documentCount = 100000, parallelism = 8)
+
+# Run progress: 75.00% complete, ETA 00:00:03
+# Fork: 1 of 1
+# Warmup Iteration   1: 1565.424 ms/op
+Iteration   1: 746.140 ms/op
+                 gc.alloc.rate:      920.210 MB/sec
+                 gc.alloc.rate.norm: 720410560.000 B/op
+                 gc.count:           5.000 counts
+                 gc.time:            459.000 ms
+
+Iteration   2: 622.033 ms/op
+                 gc.alloc.rate:      1102.165 MB/sec
+                 gc.alloc.rate.norm: 720418440.000 B/op
+                 gc.count:           3.000 counts
+                 gc.time:            344.000 ms
+
+
+
+Result "de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor":
+  684.086 ms/op
+
+Secondary result "de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.alloc.rate":
+  1011.188 MB/sec
+
+Secondary result "de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.alloc.rate.norm":
+  720414500.000 B/op
+
+Secondary result "de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.count":
+  4.000 counts
+
+Secondary result "de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.time":
+  401.500 ms
+
+
+# Run complete. Total time: 00:00:14
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                                                                (documentCount)  (parallelism)  Mode  Cnt          Score   Error   Units
+ParallelIndexingJmhBenchmark.buildWithReusedExecutor                              100000              1  avgt    2       1127.201           ms/op
+ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.alloc.rate                100000              1  avgt    2        609.152          MB/sec
+ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.alloc.rate.norm           100000              1  avgt    2  720409036.000            B/op
+ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.count                     100000              1  avgt    2          7.000          counts
+ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.time                      100000              1  avgt    2        550.000              ms
+ParallelIndexingJmhBenchmark.buildWithReusedExecutor                              100000              2  avgt    2        534.743           ms/op
+ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.alloc.rate                100000              2  avgt    2       1283.109          MB/sec
+ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.alloc.rate.norm           100000              2  avgt    2  720410400.000            B/op
+ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.count                     100000              2  avgt    2          7.000          counts
+ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.time                      100000              2  avgt    2        555.000              ms
+ParallelIndexingJmhBenchmark.buildWithReusedExecutor                              100000              4  avgt    2        562.103           ms/op
+ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.alloc.rate                100000              4  avgt    2       1229.184          MB/sec
+ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.alloc.rate.norm           100000              4  avgt    2  720411616.000            B/op
+ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.count                     100000              4  avgt    2          8.000          counts
+ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.time                      100000              4  avgt    2        754.000              ms
+ParallelIndexingJmhBenchmark.buildWithReusedExecutor                              100000              8  avgt    2        684.086           ms/op
+ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.alloc.rate                100000              8  avgt    2       1011.188          MB/sec
+ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.alloc.rate.norm           100000              8  avgt    2  720414500.000            B/op
+ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.count                     100000              8  avgt    2          8.000          counts
+ParallelIndexingJmhBenchmark.buildWithReusedExecutor:gc.time                      100000              8  avgt    2        803.000              ms
+
+Benchmark result is saved to benchmark-results/parallel-reused-100k.json
+	Command being timed: "java -Xms2g -Xmx2g -jar benchmarks-final.jar .*ParallelIndexingJmhBenchmark.buildWithReusedExecutor -p documentCount=100000 -p parallelism=1,2,4,8 -wi 1 -i 2 -w 100ms -r 100ms -f 1 -t 1 -prof gc -rf json -rff benchmark-results/parallel-reused-100k.json"
+	User time (seconds): 83.49
+	System time (seconds): 95.19
+	Percent of CPU this job got: 1146%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.58
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1789812
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 0
+	Voluntary context switches: 331
+	Involuntary context switches: 0
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,650 @@
+[
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/usr/lib/jvm/java-21-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Xms2g",
+            "-Xmx2g"
+        ],
+        "jdkVersion" : "21.0.10",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.10+7-Debian-1deb13u1",
+        "warmupIterations" : 1,
+        "warmupTime" : "100 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 2,
+        "measurementTime" : "100 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "documentCount" : "100000",
+            "parallelism" : "1"
+        },
+        "primaryMetric" : {
+            "score" : 1127.2005570000001,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 1125.269952,
+                "50.0" : 1127.2005570000001,
+                "90.0" : 1129.131162,
+                "95.0" : 1129.131162,
+                "99.0" : 1129.131162,
+                "99.9" : 1129.131162,
+                "99.99" : 1129.131162,
+                "99.999" : 1129.131162,
+                "99.9999" : 1129.131162,
+                "100.0" : 1129.131162
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    1125.269952,
+                    1129.131162
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+            "gc.alloc.rate" : {
+                "score" : 609.1517885326598,
+                "scoreError" : "NaN",
+                "scoreConfidence" : [
+                    "NaN",
+                    "NaN"
+                ],
+                "scorePercentiles" : {
+                    "0.0" : 608.0986632103508,
+                    "50.0" : 609.1517885326598,
+                    "90.0" : 610.2049138549688,
+                    "95.0" : 610.2049138549688,
+                    "99.0" : 610.2049138549688,
+                    "99.9" : 610.2049138549688,
+                    "99.99" : 610.2049138549688,
+                    "99.999" : 610.2049138549688,
+                    "99.9999" : 610.2049138549688,
+                    "100.0" : 610.2049138549688
+                },
+                "scoreUnit" : "MB/sec",
+                "rawData" : [
+                    [
+                        610.2049138549688,
+                        608.0986632103508
+                    ]
+                ]
+            },
+            "gc.alloc.rate.norm" : {
+                "score" : 7.20409036E8,
+                "scoreError" : "NaN",
+                "scoreConfidence" : [
+                    "NaN",
+                    "NaN"
+                ],
+                "scorePercentiles" : {
+                    "0.0" : 7.20408128E8,
+                    "50.0" : 7.20409036E8,
+                    "90.0" : 7.20409944E8,
+                    "95.0" : 7.20409944E8,
+                    "99.0" : 7.20409944E8,
+                    "99.9" : 7.20409944E8,
+                    "99.99" : 7.20409944E8,
+                    "99.999" : 7.20409944E8,
+                    "99.9999" : 7.20409944E8,
+                    "100.0" : 7.20409944E8
+                },
+                "scoreUnit" : "B/op",
+                "rawData" : [
+                    [
+                        7.20408128E8,
+                        7.20409944E8
+                    ]
+                ]
+            },
+            "gc.count" : {
+                "score" : 7.0,
+                "scoreError" : "NaN",
+                "scoreConfidence" : [
+                    7.0,
+                    7.0
+                ],
+                "scorePercentiles" : {
+                    "0.0" : 3.0,
+                    "50.0" : 3.5,
+                    "90.0" : 4.0,
+                    "95.0" : 4.0,
+                    "99.0" : 4.0,
+                    "99.9" : 4.0,
+                    "99.99" : 4.0,
+                    "99.999" : 4.0,
+                    "99.9999" : 4.0,
+                    "100.0" : 4.0
+                },
+                "scoreUnit" : "counts",
+                "rawData" : [
+                    [
+                        4.0,
+                        3.0
+                    ]
+                ]
+            },
+            "gc.time" : {
+                "score" : 550.0,
+                "scoreError" : "NaN",
+                "scoreConfidence" : [
+                    550.0,
+                    550.0
+                ],
+                "scorePercentiles" : {
+                    "0.0" : 252.0,
+                    "50.0" : 275.0,
+                    "90.0" : 298.0,
+                    "95.0" : 298.0,
+                    "99.0" : 298.0,
+                    "99.9" : 298.0,
+                    "99.99" : 298.0,
+                    "99.999" : 298.0,
+                    "99.9999" : 298.0,
+                    "100.0" : 298.0
+                },
+                "scoreUnit" : "ms",
+                "rawData" : [
+                    [
+                        252.0,
+                        298.0
+                    ]
+                ]
+            }
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/usr/lib/jvm/java-21-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Xms2g",
+            "-Xmx2g"
+        ],
+        "jdkVersion" : "21.0.10",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.10+7-Debian-1deb13u1",
+        "warmupIterations" : 1,
+        "warmupTime" : "100 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 2,
+        "measurementTime" : "100 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "documentCount" : "100000",
+            "parallelism" : "2"
+        },
+        "primaryMetric" : {
+            "score" : 534.743191,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 532.22596,
+                "50.0" : 534.743191,
+                "90.0" : 537.260422,
+                "95.0" : 537.260422,
+                "99.0" : 537.260422,
+                "99.9" : 537.260422,
+                "99.99" : 537.260422,
+                "99.999" : 537.260422,
+                "99.9999" : 537.260422,
+                "100.0" : 537.260422
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    532.22596,
+                    537.260422
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+            "gc.alloc.rate" : {
+                "score" : 1283.1086502198164,
+                "scoreError" : "NaN",
+                "scoreConfidence" : [
+                    "NaN",
+                    "NaN"
+                ],
+                "scorePercentiles" : {
+                    "0.0" : 1276.494132741328,
+                    "50.0" : 1283.1086502198164,
+                    "90.0" : 1289.7231676983045,
+                    "95.0" : 1289.7231676983045,
+                    "99.0" : 1289.7231676983045,
+                    "99.9" : 1289.7231676983045,
+                    "99.99" : 1289.7231676983045,
+                    "99.999" : 1289.7231676983045,
+                    "99.9999" : 1289.7231676983045,
+                    "100.0" : 1289.7231676983045
+                },
+                "scoreUnit" : "MB/sec",
+                "rawData" : [
+                    [
+                        1289.7231676983045,
+                        1276.494132741328
+                    ]
+                ]
+            },
+            "gc.alloc.rate.norm" : {
+                "score" : 7.204104E8,
+                "scoreError" : "NaN",
+                "scoreConfidence" : [
+                    "NaN",
+                    "NaN"
+                ],
+                "scorePercentiles" : {
+                    "0.0" : 7.2040868E8,
+                    "50.0" : 7.204104E8,
+                    "90.0" : 7.2041212E8,
+                    "95.0" : 7.2041212E8,
+                    "99.0" : 7.2041212E8,
+                    "99.9" : 7.2041212E8,
+                    "99.99" : 7.2041212E8,
+                    "99.999" : 7.2041212E8,
+                    "99.9999" : 7.2041212E8,
+                    "100.0" : 7.2041212E8
+                },
+                "scoreUnit" : "B/op",
+                "rawData" : [
+                    [
+                        7.2040868E8,
+                        7.2041212E8
+                    ]
+                ]
+            },
+            "gc.count" : {
+                "score" : 7.0,
+                "scoreError" : "NaN",
+                "scoreConfidence" : [
+                    7.0,
+                    7.0
+                ],
+                "scorePercentiles" : {
+                    "0.0" : 3.0,
+                    "50.0" : 3.5,
+                    "90.0" : 4.0,
+                    "95.0" : 4.0,
+                    "99.0" : 4.0,
+                    "99.9" : 4.0,
+                    "99.99" : 4.0,
+                    "99.999" : 4.0,
+                    "99.9999" : 4.0,
+                    "100.0" : 4.0
+                },
+                "scoreUnit" : "counts",
+                "rawData" : [
+                    [
+                        4.0,
+                        3.0
+                    ]
+                ]
+            },
+            "gc.time" : {
+                "score" : 555.0,
+                "scoreError" : "NaN",
+                "scoreConfidence" : [
+                    555.0,
+                    555.0
+                ],
+                "scorePercentiles" : {
+                    "0.0" : 274.0,
+                    "50.0" : 277.5,
+                    "90.0" : 281.0,
+                    "95.0" : 281.0,
+                    "99.0" : 281.0,
+                    "99.9" : 281.0,
+                    "99.99" : 281.0,
+                    "99.999" : 281.0,
+                    "99.9999" : 281.0,
+                    "100.0" : 281.0
+                },
+                "scoreUnit" : "ms",
+                "rawData" : [
+                    [
+                        281.0,
+                        274.0
+                    ]
+                ]
+            }
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/usr/lib/jvm/java-21-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Xms2g",
+            "-Xmx2g"
+        ],
+        "jdkVersion" : "21.0.10",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.10+7-Debian-1deb13u1",
+        "warmupIterations" : 1,
+        "warmupTime" : "100 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 2,
+        "measurementTime" : "100 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "documentCount" : "100000",
+            "parallelism" : "4"
+        },
+        "primaryMetric" : {
+            "score" : 562.1030344999999,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 514.778963,
+                "50.0" : 562.1030344999999,
+                "90.0" : 609.427106,
+                "95.0" : 609.427106,
+                "99.0" : 609.427106,
+                "99.9" : 609.427106,
+                "99.99" : 609.427106,
+                "99.999" : 609.427106,
+                "99.9999" : 609.427106,
+                "100.0" : 609.427106
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    609.427106,
+                    514.778963
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+            "gc.alloc.rate" : {
+                "score" : 1229.1843801736995,
+                "scoreError" : "NaN",
+                "scoreConfidence" : [
+                    "NaN",
+                    "NaN"
+                ],
+                "scorePercentiles" : {
+                    "0.0" : 1126.5790460709518,
+                    "50.0" : 1229.1843801736995,
+                    "90.0" : 1331.789714276447,
+                    "95.0" : 1331.789714276447,
+                    "99.0" : 1331.789714276447,
+                    "99.9" : 1331.789714276447,
+                    "99.99" : 1331.789714276447,
+                    "99.999" : 1331.789714276447,
+                    "99.9999" : 1331.789714276447,
+                    "100.0" : 1331.789714276447
+                },
+                "scoreUnit" : "MB/sec",
+                "rawData" : [
+                    [
+                        1126.5790460709518,
+                        1331.789714276447
+                    ]
+                ]
+            },
+            "gc.alloc.rate.norm" : {
+                "score" : 7.20411616E8,
+                "scoreError" : "NaN",
+                "scoreConfidence" : [
+                    "NaN",
+                    "NaN"
+                ],
+                "scorePercentiles" : {
+                    "0.0" : 7.20409336E8,
+                    "50.0" : 7.20411616E8,
+                    "90.0" : 7.20413896E8,
+                    "95.0" : 7.20413896E8,
+                    "99.0" : 7.20413896E8,
+                    "99.9" : 7.20413896E8,
+                    "99.99" : 7.20413896E8,
+                    "99.999" : 7.20413896E8,
+                    "99.9999" : 7.20413896E8,
+                    "100.0" : 7.20413896E8
+                },
+                "scoreUnit" : "B/op",
+                "rawData" : [
+                    [
+                        7.20409336E8,
+                        7.20413896E8
+                    ]
+                ]
+            },
+            "gc.count" : {
+                "score" : 8.0,
+                "scoreError" : "NaN",
+                "scoreConfidence" : [
+                    8.0,
+                    8.0
+                ],
+                "scorePercentiles" : {
+                    "0.0" : 3.0,
+                    "50.0" : 4.0,
+                    "90.0" : 5.0,
+                    "95.0" : 5.0,
+                    "99.0" : 5.0,
+                    "99.9" : 5.0,
+                    "99.99" : 5.0,
+                    "99.999" : 5.0,
+                    "99.9999" : 5.0,
+                    "100.0" : 5.0
+                },
+                "scoreUnit" : "counts",
+                "rawData" : [
+                    [
+                        5.0,
+                        3.0
+                    ]
+                ]
+            },
+            "gc.time" : {
+                "score" : 754.0,
+                "scoreError" : "NaN",
+                "scoreConfidence" : [
+                    754.0,
+                    754.0
+                ],
+                "scorePercentiles" : {
+                    "0.0" : 325.0,
+                    "50.0" : 377.0,
+                    "90.0" : 429.0,
+                    "95.0" : 429.0,
+                    "99.0" : 429.0,
+                    "99.9" : 429.0,
+                    "99.99" : 429.0,
+                    "99.999" : 429.0,
+                    "99.9999" : 429.0,
+                    "100.0" : 429.0
+                },
+                "scoreUnit" : "ms",
+                "rawData" : [
+                    [
+                        429.0,
+                        325.0
+                    ]
+                ]
+            }
+        }
+    },
+    {
+        "jmhVersion" : "1.37",
+        "benchmark" : "de.yuripetukhov.search.benchmark.ParallelIndexingJmhBenchmark.buildWithReusedExecutor",
+        "mode" : "avgt",
+        "threads" : 1,
+        "forks" : 1,
+        "jvm" : "/usr/lib/jvm/java-21-openjdk-amd64/bin/java",
+        "jvmArgs" : [
+            "-Xms2g",
+            "-Xmx2g"
+        ],
+        "jdkVersion" : "21.0.10",
+        "vmName" : "OpenJDK 64-Bit Server VM",
+        "vmVersion" : "21.0.10+7-Debian-1deb13u1",
+        "warmupIterations" : 1,
+        "warmupTime" : "100 ms",
+        "warmupBatchSize" : 1,
+        "measurementIterations" : 2,
+        "measurementTime" : "100 ms",
+        "measurementBatchSize" : 1,
+        "params" : {
+            "documentCount" : "100000",
+            "parallelism" : "8"
+        },
+        "primaryMetric" : {
+            "score" : 684.086368,
+            "scoreError" : "NaN",
+            "scoreConfidence" : [
+                "NaN",
+                "NaN"
+            ],
+            "scorePercentiles" : {
+                "0.0" : 622.033167,
+                "50.0" : 684.086368,
+                "90.0" : 746.139569,
+                "95.0" : 746.139569,
+                "99.0" : 746.139569,
+                "99.9" : 746.139569,
+                "99.99" : 746.139569,
+                "99.999" : 746.139569,
+                "99.9999" : 746.139569,
+                "100.0" : 746.139569
+            },
+            "scoreUnit" : "ms/op",
+            "rawData" : [
+                [
+                    746.139569,
+                    622.033167
+                ]
+            ]
+        },
+        "secondaryMetrics" : {
+            "gc.alloc.rate" : {
+                "score" : 1011.1877686451219,
+                "scoreError" : "NaN",
+                "scoreConfidence" : [
+                    "NaN",
+                    "NaN"
+                ],
+                "scorePercentiles" : {
+                    "0.0" : 920.210408894238,
+                    "50.0" : 1011.1877686451219,
+                    "90.0" : 1102.1651283960057,
+                    "95.0" : 1102.1651283960057,
+                    "99.0" : 1102.1651283960057,
+                    "99.9" : 1102.1651283960057,
+                    "99.99" : 1102.1651283960057,
+                    "99.999" : 1102.1651283960057,
+                    "99.9999" : 1102.1651283960057,
+                    "100.0" : 1102.1651283960057
+                },
+                "scoreUnit" : "MB/sec",
+                "rawData" : [
+                    [
+                        920.210408894238,
+                        1102.1651283960057
+                    ]
+                ]
+            },
+            "gc.alloc.rate.norm" : {
+                "score" : 7.204145E8,
+                "scoreError" : "NaN",
+                "scoreConfidence" : [
+                    "NaN",
+                    "NaN"
+                ],
+                "scorePercentiles" : {
+                    "0.0" : 7.2041056E8,
+                    "50.0" : 7.204145E8,
+                    "90.0" : 7.2041844E8,
+                    "95.0" : 7.2041844E8,
+                    "99.0" : 7.2041844E8,
+                    "99.9" : 7.2041844E8,
+                    "99.99" : 7.2041844E8,
+                    "99.999" : 7.2041844E8,
+                    "99.9999" : 7.2041844E8,
+                    "100.0" : 7.2041844E8
+                },
+                "scoreUnit" : "B/op",
+                "rawData" : [
+                    [
+                        7.2041056E8,
+                        7.2041844E8
+                    ]
+                ]
+            },
+            "gc.count" : {
+                "score" : 8.0,
+                "scoreError" : "NaN",
+                "scoreConfidence" : [
+                    8.0,
+                    8.0
+                ],
+                "scorePercentiles" : {
+                    "0.0" : 3.0,
+                    "50.0" : 4.0,
+                    "90.0" : 5.0,
+                    "95.0" : 5.0,
+                    "99.0" : 5.0,
+                    "99.9" : 5.0,
+                    "99.99" : 5.0,
+                    "99.999" : 5.0,
+                    "99.9999" : 5.0,
+                    "100.0" : 5.0
+                },
+                "scoreUnit" : "counts",
+                "rawData" : [
+                    [
+                        5.0,
+                        3.0
+                    ]
+                ]
+            },
+            "gc.time" : {
+                "score" : 803.0,
+                "scoreError" : "NaN",
+                "scoreConfidence" : [
+                    803.0,
+                    803.0
+                ],
+                "scorePercentiles" : {
+                    "0.0" : 344.0,
+                    "50.0" : 401.5,
+                    "90.0" : 459.0,
+                    "95.0" : 459.0,
+                    "99.0" : 459.0,
+                    "99.9" : 459.0,
+                    "99.99" : 459.0,
+                    "99.999" : 459.0,
+                    "99.9999" : 459.0,
+                    "100.0" : 459.0
+                },
+                "scoreUnit" : "ms",
+                "rawData" : [
+                    [
+                        459.0,
+                        344.0
+                    ]
+                ]
+            }
+        }
+    }
+]

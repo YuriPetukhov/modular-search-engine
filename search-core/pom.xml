@@ -25,10 +25,9 @@
             <version>${project.version}</version>
         </dependency>
         <dependency>
-            <groupId>de.yuripetukhov.search</groupId>
-            <artifactId>search-runtime</artifactId>
-            <version>${project.version}</version>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <scope>test</scope>
         </dependency>
     </dependencies>
-
 </project>

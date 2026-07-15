@@ -1,0 +1,588 @@
+# JMH version: 1.37
+# VM version: JDK 21.0.10, OpenJDK 64-Bit Server VM, 21.0.10+7-Debian-1deb13u1
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 100 ms each
+# Measurement: 2 iterations, 100 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization
+# Parameters: (documentCount = 2000, engine = sorted, mode = AND, queryCount = 200)
+
+# Run progress: 0.00% complete, ETA 00:00:03
+# Fork: 1 of 1
+# Warmup Iteration   1: 142.597 us/op
+Iteration   1: 83.924 us/op
+                 gc.alloc.rate:      88.874 MB/sec
+                 gc.alloc.rate.norm: 7848.260 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 35.568 us/op
+                 gc.alloc.rate:      140.554 MB/sec
+                 gc.alloc.rate.norm: 7775.826 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization":
+  59.746 us/op
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization:gc.alloc.rate":
+  114.714 MB/sec
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization:gc.alloc.rate.norm":
+  7812.043 B/op
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.10, OpenJDK 64-Bit Server VM, 21.0.10+7-Debian-1deb13u1
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 100 ms each
+# Measurement: 2 iterations, 100 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization
+# Parameters: (documentCount = 2000, engine = sorted, mode = OR, queryCount = 200)
+
+# Run progress: 8.33% complete, ETA 00:00:16
+# Fork: 1 of 1
+# Warmup Iteration   1: 206.328 us/op
+Iteration   1: 209.664 us/op
+                 gc.alloc.rate:      80.716 MB/sec
+                 gc.alloc.rate.norm: 17820.184 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 108.444 us/op
+                 gc.alloc.rate:      155.219 MB/sec
+                 gc.alloc.rate.norm: 17755.729 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization":
+  159.054 us/op
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization:gc.alloc.rate":
+  117.968 MB/sec
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization:gc.alloc.rate.norm":
+  17787.956 B/op
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.10, OpenJDK 64-Bit Server VM, 21.0.10+7-Debian-1deb13u1
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 100 ms each
+# Measurement: 2 iterations, 100 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization
+# Parameters: (documentCount = 2000, engine = hash, mode = AND, queryCount = 200)
+
+# Run progress: 16.67% complete, ETA 00:00:14
+# Fork: 1 of 1
+# Warmup Iteration   1: 172.590 us/op
+Iteration   1: 148.922 us/op
+                 gc.alloc.rate:      70.885 MB/sec
+                 gc.alloc.rate.norm: 11111.105 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 54.228 us/op
+                 gc.alloc.rate:      194.366 MB/sec
+                 gc.alloc.rate.norm: 11103.087 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization":
+  101.575 us/op
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization:gc.alloc.rate":
+  132.626 MB/sec
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization:gc.alloc.rate.norm":
+  11107.096 B/op
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.10, OpenJDK 64-Bit Server VM, 21.0.10+7-Debian-1deb13u1
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 100 ms each
+# Measurement: 2 iterations, 100 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization
+# Parameters: (documentCount = 2000, engine = hash, mode = OR, queryCount = 200)
+
+# Run progress: 25.00% complete, ETA 00:00:13
+# Fork: 1 of 1
+# Warmup Iteration   1: 716.513 us/op
+Iteration   1: 528.685 us/op
+                 gc.alloc.rate:      68.305 MB/sec
+                 gc.alloc.rate.norm: 38042.863 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 434.658 us/op
+                 gc.alloc.rate:      82.959 MB/sec
+                 gc.alloc.rate.norm: 38025.897 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization":
+  481.671 us/op
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization:gc.alloc.rate":
+  75.632 MB/sec
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization:gc.alloc.rate.norm":
+  38034.380 B/op
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.10, OpenJDK 64-Bit Server VM, 21.0.10+7-Debian-1deb13u1
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 100 ms each
+# Measurement: 2 iterations, 100 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization
+# Parameters: (documentCount = 2000, engine = lucene, mode = AND, queryCount = 200)
+
+# Run progress: 33.33% complete, ETA 00:00:12
+# Fork: 1 of 1
+# Warmup Iteration   1: Jul 15, 2026 5:54:01 AM org.apache.lucene.internal.vectorization.VectorizationProvider lookup
+WARNING: Java vector incubator module is not readable. For optimal vector performance, pass '--add-modules jdk.incubator.vector' to enable Vector API.
+211.537 us/op
+Iteration   1: 451.344 us/op
+                 gc.alloc.rate:      362.153 MB/sec
+                 gc.alloc.rate.norm: 172051.121 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 268.563 us/op
+                 gc.alloc.rate:      543.075 MB/sec
+                 gc.alloc.rate.norm: 172360.000 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization":
+  359.954 us/op
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization:gc.alloc.rate":
+  452.614 MB/sec
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization:gc.alloc.rate.norm":
+  172205.561 B/op
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.10, OpenJDK 64-Bit Server VM, 21.0.10+7-Debian-1deb13u1
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 100 ms each
+# Measurement: 2 iterations, 100 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization
+# Parameters: (documentCount = 2000, engine = lucene, mode = OR, queryCount = 200)
+
+# Run progress: 41.67% complete, ETA 00:00:12
+# Fork: 1 of 1
+# Warmup Iteration   1: Jul 15, 2026 5:54:04 AM org.apache.lucene.internal.vectorization.VectorizationProvider lookup
+WARNING: Java vector incubator module is not readable. For optimal vector performance, pass '--add-modules jdk.incubator.vector' to enable Vector API.
+1658.389 us/op
+Iteration   1: 2117.732 us/op
+                 gc.alloc.rate:      338.909 MB/sec
+                 gc.alloc.rate.norm: 755102.333 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 2416.269 us/op
+                 gc.alloc.rate:      272.216 MB/sec
+                 gc.alloc.rate.norm: 759188.381 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization":
+  2267.001 us/op
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization:gc.alloc.rate":
+  305.562 MB/sec
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization:gc.alloc.rate.norm":
+  757145.357 B/op
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.fullMaterialization:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.10, OpenJDK 64-Bit Server VM, 21.0.10+7-Debian-1deb13u1
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 100 ms each
+# Measurement: 2 iterations, 100 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount
+# Parameters: (documentCount = 2000, engine = sorted, mode = AND, queryCount = 200)
+
+# Run progress: 50.00% complete, ETA 00:00:11
+# Fork: 1 of 1
+# Warmup Iteration   1: 89.852 us/op
+Iteration   1: 91.846 us/op
+                 gc.alloc.rate:      8.091 MB/sec
+                 gc.alloc.rate.norm: 782.265 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 56.216 us/op
+                 gc.alloc.rate:      13.168 MB/sec
+                 gc.alloc.rate.norm: 779.837 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount":
+  74.031 us/op
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount:gc.alloc.rate":
+  10.630 MB/sec
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount:gc.alloc.rate.norm":
+  781.051 B/op
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.10, OpenJDK 64-Bit Server VM, 21.0.10+7-Debian-1deb13u1
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 100 ms each
+# Measurement: 2 iterations, 100 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount
+# Parameters: (documentCount = 2000, engine = sorted, mode = OR, queryCount = 200)
+
+# Run progress: 58.33% complete, ETA 00:00:09
+# Fork: 1 of 1
+# Warmup Iteration   1: 179.053 us/op
+Iteration   1: 185.220 us/op
+                 gc.alloc.rate:      112.349 MB/sec
+                 gc.alloc.rate.norm: 21902.279 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 121.494 us/op
+                 gc.alloc.rate:      170.950 MB/sec
+                 gc.alloc.rate.norm: 21898.490 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount":
+  153.357 us/op
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount:gc.alloc.rate":
+  141.649 MB/sec
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount:gc.alloc.rate.norm":
+  21900.385 B/op
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.10, OpenJDK 64-Bit Server VM, 21.0.10+7-Debian-1deb13u1
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 100 ms each
+# Measurement: 2 iterations, 100 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount
+# Parameters: (documentCount = 2000, engine = hash, mode = AND, queryCount = 200)
+
+# Run progress: 66.67% complete, ETA 00:00:07
+# Fork: 1 of 1
+# Warmup Iteration   1: 73.154 us/op
+Iteration   1: 45.450 us/op
+                 gc.alloc.rate:      23.631 MB/sec
+                 gc.alloc.rate.norm: 1130.174 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 30.153 us/op
+                 gc.alloc.rate:      35.408 MB/sec
+                 gc.alloc.rate.norm: 1126.868 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount":
+  37.801 us/op
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount:gc.alloc.rate":
+  29.519 MB/sec
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount:gc.alloc.rate.norm":
+  1128.521 B/op
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.10, OpenJDK 64-Bit Server VM, 21.0.10+7-Debian-1deb13u1
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 100 ms each
+# Measurement: 2 iterations, 100 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount
+# Parameters: (documentCount = 2000, engine = hash, mode = OR, queryCount = 200)
+
+# Run progress: 75.00% complete, ETA 00:00:05
+# Fork: 1 of 1
+# Warmup Iteration   1: 179.630 us/op
+Iteration   1: 241.509 us/op
+                 gc.alloc.rate:      117.687 MB/sec
+                 gc.alloc.rate.norm: 29948.106 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 96.660 us/op
+                 gc.alloc.rate:      293.815 MB/sec
+                 gc.alloc.rate.norm: 29935.261 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount":
+  169.084 us/op
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount:gc.alloc.rate":
+  205.751 MB/sec
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount:gc.alloc.rate.norm":
+  29941.683 B/op
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.10, OpenJDK 64-Bit Server VM, 21.0.10+7-Debian-1deb13u1
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 100 ms each
+# Measurement: 2 iterations, 100 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount
+# Parameters: (documentCount = 2000, engine = lucene, mode = AND, queryCount = 200)
+
+# Run progress: 83.33% complete, ETA 00:00:03
+# Fork: 1 of 1
+# Warmup Iteration   1: Jul 15, 2026 5:54:13 AM org.apache.lucene.internal.vectorization.VectorizationProvider lookup
+WARNING: Java vector incubator module is not readable. For optimal vector performance, pass '--add-modules jdk.incubator.vector' to enable Vector API.
+132.895 us/op
+Iteration   1: 491.214 us/op
+                 gc.alloc.rate:      185.855 MB/sec
+                 gc.alloc.rate.norm: 96136.273 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 399.447 us/op
+                 gc.alloc.rate:      206.323 MB/sec
+                 gc.alloc.rate.norm: 97181.769 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount":
+  445.330 us/op
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount:gc.alloc.rate":
+  196.089 MB/sec
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount:gc.alloc.rate.norm":
+  96659.021 B/op
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 21.0.10, OpenJDK 64-Bit Server VM, 21.0.10+7-Debian-1deb13u1
+# VM invoker: /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+# VM options: -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 100 ms each
+# Measurement: 2 iterations, 100 ms each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount
+# Parameters: (documentCount = 2000, engine = lucene, mode = OR, queryCount = 200)
+
+# Run progress: 91.67% complete, ETA 00:00:01
+# Fork: 1 of 1
+# Warmup Iteration   1: Jul 15, 2026 5:54:16 AM org.apache.lucene.internal.vectorization.VectorizationProvider lookup
+WARNING: Java vector incubator module is not readable. For optimal vector performance, pass '--add-modules jdk.incubator.vector' to enable Vector API.
+119.941 us/op
+Iteration   1: 327.719 us/op
+                 gc.alloc.rate:      281.719 MB/sec
+                 gc.alloc.rate.norm: 97228.523 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 373.144 us/op
+                 gc.alloc.rate:      219.208 MB/sec
+                 gc.alloc.rate.norm: 98057.249 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount":
+  350.431 us/op
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount:gc.alloc.rate":
+  250.463 MB/sec
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount:gc.alloc.rate.norm":
+  97642.886 B/op
+
+Secondary result "de.yuripetukhov.search.benchmark.BooleanSearchJmhBenchmark.queryOnlyCount:gc.count":
+  ≈ 0 counts
+
+
+# Run complete. Total time: 00:00:23
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                                                         (documentCount)  (engine)  (mode)  (queryCount)  Mode  Cnt       Score   Error   Units
+BooleanSearchJmhBenchmark.fullMaterialization                                2000    sorted     AND           200  avgt    2      59.746           us/op
+BooleanSearchJmhBenchmark.fullMaterialization:gc.alloc.rate                  2000    sorted     AND           200  avgt    2     114.714          MB/sec
+BooleanSearchJmhBenchmark.fullMaterialization:gc.alloc.rate.norm             2000    sorted     AND           200  avgt    2    7812.043            B/op
+BooleanSearchJmhBenchmark.fullMaterialization:gc.count                       2000    sorted     AND           200  avgt    2         ≈ 0          counts
+BooleanSearchJmhBenchmark.fullMaterialization                                2000    sorted      OR           200  avgt    2     159.054           us/op
+BooleanSearchJmhBenchmark.fullMaterialization:gc.alloc.rate                  2000    sorted      OR           200  avgt    2     117.968          MB/sec
+BooleanSearchJmhBenchmark.fullMaterialization:gc.alloc.rate.norm             2000    sorted      OR           200  avgt    2   17787.956            B/op
+BooleanSearchJmhBenchmark.fullMaterialization:gc.count                       2000    sorted      OR           200  avgt    2         ≈ 0          counts
+BooleanSearchJmhBenchmark.fullMaterialization                                2000      hash     AND           200  avgt    2     101.575           us/op
+BooleanSearchJmhBenchmark.fullMaterialization:gc.alloc.rate                  2000      hash     AND           200  avgt    2     132.626          MB/sec
+BooleanSearchJmhBenchmark.fullMaterialization:gc.alloc.rate.norm             2000      hash     AND           200  avgt    2   11107.096            B/op
+BooleanSearchJmhBenchmark.fullMaterialization:gc.count                       2000      hash     AND           200  avgt    2         ≈ 0          counts
+BooleanSearchJmhBenchmark.fullMaterialization                                2000      hash      OR           200  avgt    2     481.671           us/op
+BooleanSearchJmhBenchmark.fullMaterialization:gc.alloc.rate                  2000      hash      OR           200  avgt    2      75.632          MB/sec
+BooleanSearchJmhBenchmark.fullMaterialization:gc.alloc.rate.norm             2000      hash      OR           200  avgt    2   38034.380            B/op
+BooleanSearchJmhBenchmark.fullMaterialization:gc.count                       2000      hash      OR           200  avgt    2         ≈ 0          counts
+BooleanSearchJmhBenchmark.fullMaterialization                                2000    lucene     AND           200  avgt    2     359.954           us/op
+BooleanSearchJmhBenchmark.fullMaterialization:gc.alloc.rate                  2000    lucene     AND           200  avgt    2     452.614          MB/sec
+BooleanSearchJmhBenchmark.fullMaterialization:gc.alloc.rate.norm             2000    lucene     AND           200  avgt    2  172205.561            B/op
+BooleanSearchJmhBenchmark.fullMaterialization:gc.count                       2000    lucene     AND           200  avgt    2         ≈ 0          counts
+BooleanSearchJmhBenchmark.fullMaterialization                                2000    lucene      OR           200  avgt    2    2267.001           us/op
+BooleanSearchJmhBenchmark.fullMaterialization:gc.alloc.rate                  2000    lucene      OR           200  avgt    2     305.562          MB/sec
+BooleanSearchJmhBenchmark.fullMaterialization:gc.alloc.rate.norm             2000    lucene      OR           200  avgt    2  757145.357            B/op
+BooleanSearchJmhBenchmark.fullMaterialization:gc.count                       2000    lucene      OR           200  avgt    2         ≈ 0          counts
+BooleanSearchJmhBenchmark.queryOnlyCount                                     2000    sorted     AND           200  avgt    2      74.031           us/op
+BooleanSearchJmhBenchmark.queryOnlyCount:gc.alloc.rate                       2000    sorted     AND           200  avgt    2      10.630          MB/sec
+BooleanSearchJmhBenchmark.queryOnlyCount:gc.alloc.rate.norm                  2000    sorted     AND           200  avgt    2     781.051            B/op
+BooleanSearchJmhBenchmark.queryOnlyCount:gc.count                            2000    sorted     AND           200  avgt    2         ≈ 0          counts
+BooleanSearchJmhBenchmark.queryOnlyCount                                     2000    sorted      OR           200  avgt    2     153.357           us/op
+BooleanSearchJmhBenchmark.queryOnlyCount:gc.alloc.rate                       2000    sorted      OR           200  avgt    2     141.649          MB/sec
+BooleanSearchJmhBenchmark.queryOnlyCount:gc.alloc.rate.norm                  2000    sorted      OR           200  avgt    2   21900.385            B/op
+BooleanSearchJmhBenchmark.queryOnlyCount:gc.count                            2000    sorted      OR           200  avgt    2         ≈ 0          counts
+BooleanSearchJmhBenchmark.queryOnlyCount                                     2000      hash     AND           200  avgt    2      37.801           us/op
+BooleanSearchJmhBenchmark.queryOnlyCount:gc.alloc.rate                       2000      hash     AND           200  avgt    2      29.519          MB/sec
+BooleanSearchJmhBenchmark.queryOnlyCount:gc.alloc.rate.norm                  2000      hash     AND           200  avgt    2    1128.521            B/op
+BooleanSearchJmhBenchmark.queryOnlyCount:gc.count                            2000      hash     AND           200  avgt    2         ≈ 0          counts
+BooleanSearchJmhBenchmark.queryOnlyCount                                     2000      hash      OR           200  avgt    2     169.084           us/op
+BooleanSearchJmhBenchmark.queryOnlyCount:gc.alloc.rate                       2000      hash      OR           200  avgt    2     205.751          MB/sec
+BooleanSearchJmhBenchmark.queryOnlyCount:gc.alloc.rate.norm                  2000      hash      OR           200  avgt    2   29941.683            B/op
+BooleanSearchJmhBenchmark.queryOnlyCount:gc.count                            2000      hash      OR           200  avgt    2         ≈ 0          counts
+BooleanSearchJmhBenchmark.queryOnlyCount                                     2000    lucene     AND           200  avgt    2     445.330           us/op
+BooleanSearchJmhBenchmark.queryOnlyCount:gc.alloc.rate                       2000    lucene     AND           200  avgt    2     196.089          MB/sec
+BooleanSearchJmhBenchmark.queryOnlyCount:gc.alloc.rate.norm                  2000    lucene     AND           200  avgt    2   96659.021            B/op
+BooleanSearchJmhBenchmark.queryOnlyCount:gc.count                            2000    lucene     AND           200  avgt    2         ≈ 0          counts
+BooleanSearchJmhBenchmark.queryOnlyCount                                     2000    lucene      OR           200  avgt    2     350.431           us/op
+BooleanSearchJmhBenchmark.queryOnlyCount:gc.alloc.rate                       2000    lucene      OR           200  avgt    2     250.463          MB/sec
+BooleanSearchJmhBenchmark.queryOnlyCount:gc.alloc.rate.norm                  2000    lucene      OR           200  avgt    2   97642.886            B/op
+BooleanSearchJmhBenchmark.queryOnlyCount:gc.count                            2000    lucene      OR           200  avgt    2         ≈ 0          counts
+
+Benchmark result is saved to benchmark-results/boolean-final.json
+	Command being timed: "java -Xms2g -Xmx2g -jar benchmarks-final.jar .*BooleanSearchJmhBenchmark.* -p documentCount=2000 -p queryCount=200 -wi 1 -i 2 -w 100ms -r 100ms -f 1 -t 1 -prof gc -rf json -rff benchmark-results/boolean-final.json"
+	User time (seconds): 87.71
+	System time (seconds): 19.69
+	Percent of CPU this job got: 445%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:24.13
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 807340
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 0
+	Voluntary context switches: 306
+	Involuntary context switches: 0
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

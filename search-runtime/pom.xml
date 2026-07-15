@@ -16,7 +16,7 @@
     <dependencies>
         <dependency>
             <groupId>de.yuripetukhov.search</groupId>
-            <artifactId>search-api</artifactId>
+            <artifactId>search-container</artifactId>
             <version>${project.version}</version>
         </dependency>
         <dependency>
@@ -25,15 +25,9 @@
             <version>${project.version}</version>
         </dependency>
         <dependency>
-            <groupId>de.yuripetukhov.search</groupId>
-            <artifactId>search-container</artifactId>
-            <version>${project.version}</version>
-        </dependency>
-        <dependency>
-            <groupId>de.yuripetukhov.search</groupId>
-            <artifactId>plugin-management</artifactId>
-            <version>${project.version}</version>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <scope>test</scope>
         </dependency>
     </dependencies>
-
 </project>

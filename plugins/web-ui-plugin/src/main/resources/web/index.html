@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Modular Search Engine</title>
+    <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<div class="app-shell">
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-mark">MS</div>
+            <div>
+                <strong>Modular Search</strong>
+                <span>Engine dashboard</span>
+            </div>
+        </div>
+        <nav id="navigation">
+            <button class="nav-item active" data-page="dashboard">Обзор</button>
+            <button class="nav-item" data-page="search">Поиск</button>
+            <button class="nav-item" data-page="indexing">Индексация</button>
+            <button class="nav-item" data-page="sources">Источники</button>
+            <button class="nav-item" data-page="documents">Документы</button>
+            <button class="nav-item" data-page="plugins">Плагины</button>
+            <button class="nav-item" data-page="comparison">Сравнение</button>
+            <button class="nav-item" data-page="tasks">Тесты и задачи</button>
+        </nav>
+        <div class="sidebar-footer">
+            <span class="status-dot"></span>
+            <span id="server-address">Подключение…</span>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">Java 17 · Dynamic plugins · BM25</p>
+                <h1 id="page-title">Обзор проекта</h1>
+            </div>
+            <div class="topbar-actions">
+                <button class="button ghost" id="refresh-button">Обновить</button>
+                <button class="button danger ghost" id="shutdown-button">Остановить</button>
+            </div>
+        </header>
+
+        <div id="notification" class="notification hidden"></div>
+
+        <section class="page active" id="page-dashboard">
+            <div class="metric-grid">
+                <article class="metric-card"><span>Документы</span><strong id="metric-documents">—</strong></article>
+                <article class="metric-card"><span>Плагины</span><strong id="metric-plugins">—</strong></article>
+                <article class="metric-card"><span>Индекс</span><strong id="metric-index">—</strong></article>
+                <article class="metric-card"><span>Ranking</span><strong id="metric-ranking">—</strong></article>
+            </div>
+            <div class="two-column">
+                <article class="panel">
+                    <div class="panel-heading"><div><p class="eyebrow">Runtime</p><h2>Активные привязки</h2></div></div>
+                    <div id="bindings-list" class="key-value-list"></div>
+                </article>
+                <article class="panel">
+                    <div class="panel-heading"><div><p class="eyebrow">Storage</p><h2>Состояние индекса</h2></div></div>
+                    <p class="muted">Сохраните документы и статистику в бинарный snapshot.</p>
+                    <div class="storage-location" id="storage-location">—</div>
+                    <button class="button primary" id="save-button">Сохранить snapshot</button>
+                    <div id="save-result" class="inline-result"></div>
+                </article>
+            </div>
+        </section>
+
+        <section class="page" id="page-search">
+            <div class="two-column search-layout">
+                <article class="panel">
+                    <div class="panel-heading"><div><p class="eyebrow">Boolean</p><h2>AND / OR поиск</h2></div></div>
+                    <form id="boolean-search-form" class="form-stack">
+                        <label>Запрос<textarea name="query" rows="3" placeholder="java algorithms" required></textarea></label>
+                        <label>Режим<select name="mode"><option>AND</option><option>OR</option></select></label>
+                        <button class="button primary" type="submit">Найти</button>
+                    </form>
+                </article>
+                <article class="panel">
+                    <div class="panel-heading"><div><p class="eyebrow">BM25</p><h2>Ранжированный top-k</h2></div></div>
+                    <form id="ranked-search-form" class="form-stack">
+                        <label>Запрос<textarea name="query" rows="3" placeholder="search algorithms" required></textarea></label>
+                        <label>Top K<input name="limit" type="number" min="1" max="1000" value="10"></label>
+                        <button class="button primary" type="submit">Ранжировать</button>
+                    </form>
+                </article>
+            </div>
+            <article class="panel exact-search-panel">
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">Exact phrase</p>
+                        <h2>Точное совпадение: naive vs Boyer-Moore</h2>
+                    </div>
+                </div>
+                <p class="muted">
+                    Отдельный режим поиска по точной строке. Он не заменяет BM25,
+                    а показывает альтернативную задачу: найти буквальное вхождение
+                    фразы в текстах документов и сравнить простой проход с алгоритмом
+                    Бойера-Мура.
+                </p>
+                <form id="exact-search-form" class="form-stack exact-form">
+                    <label>Фраза<textarea name="query" rows="2" placeholder="binary snapshot" required></textarea></label>
+                    <div class="exact-options">
+                        <label>Алгоритм<select name="algorithmId"><option value="boyer-moore-exact-search">Boyer-Moore</option><option value="naive-exact-search">Naive baseline</option></select></label>
+                        <label>Limit<input name="limit" type="number" min="1" max="1000" value="20"></label>
+                        <label class="checkbox-label"><input name="caseSensitive" type="checkbox" value="true"> Учитывать регистр</label>
+                    </div>
+                    <div class="form-actions">
+                        <button class="button primary" type="submit">Найти точно</button>
+                        <button class="button ghost" type="button" id="exact-compare-button">Сравнить алгоритмы</button>
+                    </div>
+                </form>
+                <div id="exact-results" class="exact-results empty-state">Выполните exact search или сравнение алгоритмов.</div>
+            </article>
+            <article class="panel exact-search-panel">
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">Aho-Corasick</p>
+                        <h2>Поиск множества шаблонов</h2>
+                    </div>
+                </div>
+                <p class="muted">
+                    Отдельный режим для поиска словаря терминов. Naive baseline
+                    проверяет каждый шаблон отдельно, а Aho-Corasick строит автомат
+                    и ищет все шаблоны за один проход по тексту.
+                </p>
+                <form id="pattern-search-form" class="form-stack exact-form">
+                    <label>Шаблоны, по одному на строку или через запятую<textarea name="patterns" rows="4" placeholder="configuration&#10;theme&#10;plugin" required></textarea></label>
+                    <div class="exact-options">
+                        <label>Алгоритм<select name="algorithmId"><option value="aho-corasick-multi-pattern-search">Aho-Corasick</option><option value="naive-multi-pattern-search">Naive baseline</option></select></label>
+                        <label>Limit<input name="limit" type="number" min="1" max="5000" value="50"></label>
+                        <label class="checkbox-label"><input name="caseSensitive" type="checkbox" value="true"> Учитывать регистр</label>
+                    </div>
+                    <div class="form-actions">
+                        <button class="button primary" type="submit">Искать шаблоны</button>
+                        <button class="button ghost" type="button" id="pattern-compare-button">Сравнить алгоритмы</button>
+                    </div>
+                </form>
+                <div id="pattern-results" class="exact-results empty-state">Выполните поиск по словарю или сравнение алгоритмов.</div>
+            </article>
+            <article class="panel exact-search-panel">
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">KWIC</p>
+                        <h2>Контекст употребления слова или фразы</h2>
+                    </div>
+                </div>
+                <p class="muted">
+                    Context search ищет точные вхождения и показывает левый и правый
+                    контекст. Это удобно для корпусного анализа, терминов и будущих
+                    PDF-журналов.
+                </p>
+                <form id="context-search-form" class="form-stack exact-form">
+                    <label>Слово или фраза<textarea name="query" rows="2" placeholder="configuration" required></textarea></label>
+                    <div class="exact-options context-options">
+                        <label>Алгоритм<select name="algorithmId"><option value="boyer-moore-exact-search">Boyer-Moore</option><option value="naive-exact-search">Naive baseline</option></select></label>
+                        <label>Limit<input name="limit" type="number" min="1" max="5000" value="50"></label>
+                        <label>Context words<input name="contextWords" type="number" min="1" max="50" value="6"></label>
+                        <label class="checkbox-label"><input name="caseSensitive" type="checkbox" value="true"> Учитывать регистр</label>
+                    </div>
+                    <div class="form-actions">
+                        <button class="button primary" type="submit">Показать контексты</button>
+                        <button class="button ghost" type="button" id="context-compare-button">Сравнить алгоритмы</button>
+                    </div>
+                </form>
+                <div id="context-results" class="exact-results empty-state">Выполните context search или сравнение алгоритмов.</div>
+            </article>
+            <article class="panel exact-search-panel">
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">SimHash / Jaccard</p>
+                        <h2>Поиск похожих документов</h2>
+                    </div>
+                </div>
+                <p class="muted">
+                    Similarity search ищет пары похожих документов. Jaccard считает
+                    точное пересечение множеств токенов, а SimHash строит короткую
+                    fingerprint-подпись и сравнивает документы по расстоянию Хэмминга.
+                </p>
+                <form id="similarity-search-form" class="form-stack exact-form">
+                    <div class="exact-options context-options">
+                        <label>Алгоритм<select name="algorithmId"><option value="simhash-document-similarity">SimHash</option><option value="jaccard-token-similarity">Jaccard token baseline</option></select></label>
+                        <label>Min score<input name="minScore" type="number" min="0" max="1" step="0.01" value="0.80"></label>
+                        <label>Limit<input name="limit" type="number" min="1" max="5000" value="50"></label>
+                    </div>
+                    <div class="form-actions">
+                        <button class="button primary" type="submit">Найти похожие</button>
+                        <button class="button ghost" type="button" id="similarity-compare-button">Сравнить алгоритмы</button>
+                    </div>
+                </form>
+                <div id="similarity-results" class="exact-results empty-state">Выполните similarity search или сравнение алгоритмов.</div>
+            </article>
+            <article class="panel exact-search-panel">
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">HyperLogLog / Count-Min Sketch</p>
+                        <h2>Статистика корпуса</h2>
+                    </div>
+                </div>
+                <p class="muted">
+                    Corpus statistics показывает частотный словарь и число уникальных
+                    терминов. Exact baseline хранит точные частоты в HashMap, а sketch
+                    вариант использует HyperLogLog для уникальных терминов и Count-Min
+                    Sketch для приблизительных частот.
+                </p>
+                <form id="corpus-statistics-form" class="form-stack exact-form">
+                    <div class="exact-options corpus-options">
+                        <label>Алгоритм<select name="algorithmId"><option value="exact-corpus-statistics">Exact HashMap baseline</option><option value="sketch-corpus-statistics">HyperLogLog + Count-Min Sketch</option></select></label>
+                        <label>Top terms<input name="topTerms" type="number" min="1" max="500" value="20"></label>
+                    </div>
+                    <div class="form-actions">
+                        <button class="button primary" type="submit">Посчитать статистику</button>
+                        <button class="button ghost" type="button" id="corpus-statistics-compare-button">Сравнить алгоритмы</button>
+                    </div>
+                </form>
+                <div id="corpus-statistics-results" class="exact-results empty-state">Выполните corpus statistics или сравнение алгоритмов.</div>
+            </article>
+            <article class="panel exact-search-panel">
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">Vector retrieval</p>
+                        <h2>Векторный поиск</h2>
+                    </div>
+                </div>
+                <p class="muted">
+                    Vector search — подготовительный слой для будущего semantic search.
+                    Используются локальные лексические векторы: hashing trick
+                    и TF-IDF cosine. В дальнейшем планируется расширение этой ветки настоящими embeddings.
+                </p>
+                <form id="vector-search-form" class="form-stack exact-form">
+                    <label>Запрос<textarea name="query" rows="2" placeholder="how to configure plugins" required></textarea></label>
+                    <div class="exact-options context-options">
+                        <label>Алгоритм<select name="algorithmId"><option value="hashing-vector-search">Hashing vector cosine</option><option value="tfidf-vector-search">TF-IDF vector cosine</option></select></label>
+                        <label>Limit<input name="limit" type="number" min="1" max="5000" value="20"></label>
+                    </div>
+                    <div class="form-actions">
+                        <button class="button primary" type="submit">Векторный поиск</button>
+                        <button class="button ghost" type="button" id="vector-search-compare-button">Сравнить алгоритмы</button>
+                    </div>
+                </form>
+                <div id="vector-search-results" class="exact-results empty-state">Выполните vector search или сравнение алгоритмов.</div>
+            </article>
+            <article class="panel results-panel">
+                <div class="panel-heading"><div><p class="eyebrow">Results</p><h2 id="search-results-title">Результаты поиска</h2></div><span id="search-meta" class="badge">нет запроса</span></div>
+                <div id="search-results" class="empty-state">Выполните boolean- или BM25-поиск.</div>
+            </article>
+        </section>
+
+        <section class="page" id="page-indexing">
+            <div class="two-column">
+                <article class="panel">
+                    <div class="panel-heading"><div><p class="eyebrow">Single document</p><h2>Добавить документ</h2></div></div>
+                    <form id="document-form" class="form-stack">
+                        <label>ID<input name="documentId" placeholder="d21" required></label>
+                        <label>Текст<textarea name="text" rows="6" placeholder="Document text" required></textarea></label>
+                        <button class="button primary" type="submit">Индексировать</button>
+                    </form>
+                </article>
+                <article class="panel">
+                    <div class="panel-heading"><div><p class="eyebrow">Parallel batch</p><h2>Загрузить TSV</h2></div></div>
+                    <form id="import-form" class="form-stack" enctype="multipart/form-data">
+                        <label>TSV-файл<input name="file" type="file" accept=".tsv,.txt,text/tab-separated-values" required></label>
+                        <label>Потоки<input name="parallelism" type="number" min="1" max="256" value="4"></label>
+                        <button class="button primary" type="submit">Запустить индексацию</button>
+                    </form>
+                    <div id="indexing-report" class="report-grid hidden"></div>
+                </article>
+            </div>
+        </section>
+
+
+        <section class="page" id="page-sources">
+            <article class="panel">
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">Configured ingestion</p>
+                        <h2>Источники документов</h2>
+                    </div>
+                    <button class="button ghost" id="reload-sources">Обновить</button>
+                </div>
+                <p class="muted source-note">
+                    Синхронизация выполняет пакетный upsert в существующий индекс.
+                    Удаление документов, исчезнувших из источника, будет добавлено
+                    отдельным этапом.
+                </p>
+                <div id="sources-list" class="source-list"></div>
+            </article>
+        </section>
+
+        <section class="page" id="page-documents">
+            <article class="panel">
+                <div class="panel-heading"><div><p class="eyebrow">Collection</p><h2>Документы</h2></div><button class="button ghost" id="reload-documents">Обновить список</button></div>
+                <div id="documents-list" class="document-list"></div>
+            </article>
+        </section>
+
+        <section class="page" id="page-plugins">
+            <article class="panel">
+                <div class="panel-heading"><div><p class="eyebrow">Plugin inventory</p><h2>Загруженные плагины</h2></div></div>
+                <div class="table-wrap"><table><thead><tr><th>Плагин</th><th>Версия</th><th>Компоненты</th><th>Зависимости</th></tr></thead><tbody id="plugins-table"></tbody></table></div>
+            </article>
+        </section>
+
+        <section class="page" id="page-comparison">
+            <article class="panel comparison-intro">
+                <div class="panel-heading">
+                    <div>
+                        <p class="eyebrow">JMH demonstration</p>
+                        <h2>Сравнение алгоритмов</h2>
+                    </div>
+                    <button class="button ghost" id="reload-benchmarks">Обновить</button>
+                </div>
+                <p class="muted">
+                    Быстрый профиль для живой демонстрации. Используются существующие
+                    JMH benchmark-классы, одинаковые синтетические наборы и отдельный
+                    fork JVM. Чем меньше average time, тем быстрее операция.
+                </p>
+                <div class="benchmark-methodology">
+                    <span>Warmup: 1 × 100 ms</span>
+                    <span>Measurement: 2 × 150 ms</span>
+                    <span>Forks: 1</span>
+                    <span>Результат: JMH JSON</span>
+                </div>
+            </article>
+            <div id="benchmark-list" class="benchmark-list">
+                <div class="empty-state">Загрузка benchmark-сценариев…</div>
+            </div>
+        </section>
+
+        <section class="page" id="page-tasks">
+            <div class="task-layout">
+                <article class="panel">
+                    <div class="panel-heading"><div><p class="eyebrow">Whitelist</p><h2>Готовые задачи</h2></div></div>
+                    <p class="muted">Запускаются только заранее определённые Maven/JMH-команды. Произвольный shell-ввод отсутствует.</p>
+                    <div id="task-definitions" class="task-definition-list"></div>
+                </article>
+                <article class="panel task-runs-panel">
+                    <div class="panel-heading"><div><p class="eyebrow">Async execution</p><h2>Запуски</h2></div><button class="button ghost" id="reload-tasks">Обновить</button></div>
+                    <div id="task-runs" class="task-run-list"></div>
+                </article>
+            </div>
+            <article class="panel log-panel">
+                <div class="panel-heading"><div><p class="eyebrow">Output</p><h2 id="task-log-title">Лог задачи</h2></div><button class="button danger ghost hidden" id="cancel-task">Отменить</button></div>
+                <pre id="task-log">Выберите запуск задачи.</pre>
+            </article>
+        </section>
+    </main>
+</div>
+<script src="/app.js" defer></script>
+</body>
+</html>
